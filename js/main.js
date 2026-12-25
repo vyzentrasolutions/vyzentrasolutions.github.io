@@ -149,7 +149,10 @@
       menuBtn.setAttribute("aria-expanded", String(open));
     });
     drawer.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => drawer.classList.remove("open"));
+      link.addEventListener("click", () => {
+        drawer.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+      });
     });
   }
 
@@ -280,6 +283,125 @@
     });
   }
   paintShowcase();
+
+  const testimonials = [
+    {
+      product: "preschool",
+      kind: "Pre-school ERP",
+      brand: "Sunshine Kids",
+      name: "Lakshmi Narayanan",
+      role: "Campus administrator",
+      city: "Hyderabad",
+      quote: "Fee day used to mean three notebooks and a parent standing at the gate. Now I open Sunshine Kids, see who is pending, and the WhatsApp reminder goes out with the amount already filled. Parents trust the receipt."
+    },
+    {
+      product: "school",
+      kind: "School ERP",
+      brand: "Horizon Public School",
+      name: "Rajeshwari Menon",
+      role: "Principal",
+      city: "Kochi",
+      quote: "Attendance, fees and marks used to live in different registers. Horizon Public School now has one screen for the office. I can check a class before assembly and message a parent without waiting for the clerk."
+    },
+    {
+      product: "academy",
+      kind: "Academy ERP",
+      brand: "Northstar Academy",
+      name: "Arjun Deshpande",
+      role: "Founder",
+      city: "Pune",
+      quote: "Admissions and fee follow-up were slipping between batches. Northstar Academy keeps the student list, dues and reminders in one place. I run the academy from my phone between classes."
+    },
+    {
+      product: "cafe",
+      kind: "Café / Restaurant POS",
+      brand: "Harbour Café",
+      name: "Farhan Qureshi",
+      role: "Owner",
+      city: "Bengaluru",
+      quote: "The lunch rush used to slow the counter. Harbour Café POS takes the order, prints the bill and shows today’s sales without a second book. My staff learned it in one afternoon."
+    },
+    {
+      product: "salon",
+      kind: "Salon POS",
+      brand: "Salon Desk",
+      name: "Meera Iyer",
+      role: "Salon owner",
+      city: "Chennai",
+      quote: "Appointments, billing and the customer WhatsApp used to sit in three apps. Salon Desk keeps the day on one screen. A client can book, sit, pay, and leave with the bill on their phone."
+    },
+    {
+      product: "invoicing",
+      kind: "Invoicing software",
+      brand: "Northline Signs",
+      name: "Suresh Patel",
+      role: "Partner",
+      city: "Ahmedabad",
+      quote: "Estimates and invoices for signage jobs were handwritten and easy to lose. Northline Signs now carries our stamp, GST and the job note. Clients pay faster because the bill looks like our shop."
+    }
+  ];
+
+  const filters = document.getElementById("testimonial-filters");
+  const grid = document.getElementById("testimonial-grid");
+  let activeTestimonial = "all";
+
+  function paintTestimonials() {
+    if (!grid) return;
+    grid.innerHTML = "";
+    testimonials.forEach((item) => {
+      if (activeTestimonial !== "all" && item.product !== activeTestimonial) return;
+      const article = document.createElement("article");
+      article.className = "testimonial-card reveal in";
+      article.innerHTML = "<span class=\"tag\">" + item.kind + " · " + item.brand + "</span>"
+        + "<blockquote>“" + item.quote + "”</blockquote>"
+        + "<div class=\"testimonial-person\"><div class=\"testimonial-avatar\" aria-hidden=\"true\">" + item.name.split(" ").map((part) => part[0]).join("").slice(0, 2) + "</div>"
+        + "<div><strong>" + item.name + "</strong><span>" + item.role + " · " + item.city + "</span></div></div>";
+      grid.appendChild(article);
+    });
+    grid.querySelectorAll(".testimonial-card").forEach((card) => {
+      if (reduceMotion) return;
+      card.addEventListener("pointermove", (event) => {
+        const rect = card.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = "rotateY(" + (x * 8) + "deg) rotateX(" + (-y * 8) + "deg) translateY(-3px)";
+      });
+      card.addEventListener("pointerleave", () => {
+        card.style.transform = "";
+      });
+    });
+    if (filters) {
+      filters.querySelectorAll(".testimonial-filter").forEach((btn) => {
+        btn.classList.toggle("is-active", btn.dataset.filter === activeTestimonial);
+      });
+    }
+  }
+
+  if (filters) {
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "testimonial-filter is-active";
+    allBtn.dataset.filter = "all";
+    allBtn.textContent = "All products";
+    allBtn.addEventListener("click", () => {
+      activeTestimonial = "all";
+      paintTestimonials();
+    });
+    filters.appendChild(allBtn);
+    products.forEach((product) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "testimonial-filter";
+      btn.dataset.filter = product.id;
+      btn.textContent = product.brand;
+      btn.addEventListener("click", () => {
+        activeTestimonial = product.id;
+        paintTestimonials();
+      });
+      filters.appendChild(btn);
+    });
+  }
+  paintTestimonials();
 
   const cards = document.getElementById("work-cards");
   if (cards) {
