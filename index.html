@@ -1,43 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vyzentra Solutions</title>
-    <meta name="description" content="Vyzentra Solutions builds software for every kind of business.">
-    <link rel="icon" href="logo.png">
-    <style>
-        :root { color-scheme: light; }
-        * { box-sizing: border-box; }
-        body {
-            margin: 0;
-            min-height: 100vh;
-            display: grid;
-            place-items: center;
-            font-family: Inter, "Segoe UI", sans-serif;
-            background: #f7f8fb;
-            color: #0f2744;
-        }
-        main { text-align: center; padding: 2.5rem 1.25rem; max-width: 40rem; }
-        img { width: min(100%, 28rem); height: auto; }
-        p { color: #3d5166; font-size: 1.05rem; line-height: 1.6; margin: 1.25rem 0 1.75rem; }
-        a {
-            display: inline-block;
-            background: #0f2744;
-            color: #fff;
-            text-decoration: none;
-            font-weight: 650;
-            padding: 0.85rem 1.25rem;
-            border-radius: 0.8rem;
-        }
-        a:hover { background: #16365c; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vyzentra Solutions | Custom software for every kind of business</title>
+  <meta name="description" content="Vyzentra Solutions builds custom software for preschools, schools, academies, cafés, salons and shops. See the product creatives, then talk to us.">
+  <link rel="icon" href="assets/img/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-    <main>
-        <img src="logo.png" alt="Vyzentra Solutions">
-        <p>Software for every kind of business.</p>
-        <a href="preschool-erp/">Open Preschool ERP</a>
-    </main>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Vyzentra Solutions home">
+        <img src="assets/img/logo.png" alt="Vyzentra Solutions">
+      </a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#work">Our work</a>
+        <a href="#custom">Custom software</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a class="btn btn-ghost" data-whatsapp href="#contact">WhatsApp</a>
+        <a class="btn btn-primary" href="#products">See the work</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <a href="#products">Products</a>
+    <a href="#work">Our work</a>
+    <a href="#custom">Custom software</a>
+    <a href="#contact">Contact</a>
+    <a data-whatsapp href="#contact">WhatsApp</a>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div>
+          <div class="kicker">Custom software studio</div>
+          <h1>Software for the business <em>you actually run.</em></h1>
+          <p class="lede">Vyzentra Solutions builds custom web and app solutions for preschools, schools, academies, cafés, salons, shops and workshops. Phone and desk. Your brand. Your books.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">See the product creatives</a>
+            <a class="btn btn-ghost" data-whatsapp href="#contact">Talk on WhatsApp</a>
+          </div>
+          <div class="hero-meta">
+            <div><strong>Six live products</strong> Built around real counters</div>
+            <div><strong>Dummy brands</strong> See the screens, not a client login</div>
+            <div><strong>Custom builds</strong> Made around your floor</div>
+          </div>
+        </div>
+        <div class="hero-stage" id="hero-stage">
+          <div class="device-3d" id="hero-device">
+            <div class="laptop">
+              <img id="hero-desk" src="assets/creatives/preschool/desk-home.png" alt="Sunshine Kids preschool dashboard on a laptop">
+              <div class="laptop-base"></div>
+            </div>
+            <div class="phone-float">
+              <img id="hero-phone" src="assets/creatives/preschool/phone-dashboard.png" alt="Sunshine Kids preschool app on a phone">
+            </div>
+            <div class="float-chip" id="hero-chip"><b>Sunshine Kids</b>Pre-school ERP · Hyderabad</div>
+          </div>
+          <div class="hero-dots" id="hero-dots" aria-label="Featured products"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="wrap trust-row">
+        <article class="reveal"><strong>01</strong><span>Your logo, stamp and the words already on your bill</span></article>
+        <article class="reveal"><strong>02</strong><span>Installs on the phone. Opens on the laptop.</span></article>
+        <article class="reveal"><strong>03</strong><span>Records stay in a Google Sheet on your account</span></article>
+        <article class="reveal"><strong>04</strong><span>WhatsApp messages open in your own chat</span></article>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Product creatives</div>
+          <h2>See the work, without opening a client app.</h2>
+          <p class="sub">Each product is shown with a dummy brand. Tap a business, then move through the screens a visitor would actually use.</p>
+        </div>
+        <div class="product-tabs reveal" id="product-tabs" role="tablist" aria-label="Products"></div>
+        <div class="showcase reveal" id="showcase">
+          <div class="showcase-copy">
+            <img class="showcase-logo" id="showcase-logo" src="assets/creatives/preschool/logo.png" alt="">
+            <div class="kicker" id="showcase-kicker">Pre-school ERP</div>
+            <h3 id="showcase-title">Sunshine Kids</h3>
+            <p id="showcase-copy">Admissions, fees, receipts and parent reminders for a preschool campus.</p>
+            <div class="screen-pills" id="screen-pills"></div>
+            <ul class="feature-list" id="feature-list"></ul>
+            <a class="btn btn-primary" href="#contact">Ask for this product</a>
+          </div>
+          <div class="showcase-stage" id="showcase-stage">
+            <div class="device-3d" id="showcase-device">
+              <div class="laptop">
+                <img id="showcase-desk" src="assets/creatives/preschool/desk-home.png" alt="Sunshine Kids dashboard">
+                <div class="laptop-base"></div>
+              </div>
+              <div class="phone-float">
+                <img id="showcase-phone" src="assets/creatives/preschool/phone-dashboard.png" alt="Sunshine Kids on a phone">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Already built</div>
+          <h2>A different app for each counter.</h2>
+          <p class="sub">Hover a card to tilt it. These creatives use dummy brands so you can understand the service before we put your name on it.</p>
+        </div>
+        <div class="cards-3d" id="work-cards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="custom">
+      <div class="wrap custom-grid">
+        <div class="reveal">
+          <div class="kicker">Custom software</div>
+          <h2>If your counter is different, we build that.</h2>
+          <p class="sub">Vyzentra is a custom software studio. We start from a live product when it fits, and we shape a new app when the work on your floor needs its own screens.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Tell us the business</a>
+            <a class="btn btn-ghost" data-gmail href="#contact">Write on Gmail</a>
+          </div>
+        </div>
+        <div class="promise reveal">
+          <article>
+            <h3>Your brand</h3>
+            <p>Logo, name, stamp and the words you already use. It looks like your business.</p>
+          </article>
+          <article>
+            <h3>Phone and desk</h3>
+            <p>The counter, the classroom and the office open the same app.</p>
+          </article>
+          <article>
+            <h3>Your data</h3>
+            <p>The books live in a Google Sheet on your own account. You can open it.</p>
+          </article>
+          <article>
+            <h3>Weak-line ready</h3>
+            <p>The screen reads from the device and syncs when the network returns.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Getting started</div>
+          <h2>A working business, live in four steps.</h2>
+        </div>
+        <div class="steps">
+          <article class="reveal"><span>01</span><h3>See the screens</h3><p>Walk the creatives for the closest product and tell us what should change.</p></article>
+          <article class="reveal"><span>02</span><h3>Send the brand</h3><p>Logo, stamp, the words on your bill, and how you collect money today.</p></article>
+          <article class="reveal"><span>03</span><h3>We set it up</h3><p>Your link, your sheet, your menu or your classes. Usually within a day.</p></article>
+          <article class="reveal"><span>04</span><h3>You run it</h3><p>Staff use the phone. You keep the Google Sheet. We stay for the updates.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="kicker">Talk to Vyzentra</div>
+          <h2>Tell us the business. We will show you the app.</h2>
+        </div>
+        <div class="contact-panel reveal">
+          <div>
+            <h3>Pravalika</h3>
+            <p class="sub">Product Manager, Vyzentra Solutions</p>
+            <p><a data-phone href="tel:+919866397908">+91 98663 97908</a></p>
+            <p><a data-gmail-text href="mailto:vyzentrasolution@gmail.com">vyzentrasolution@gmail.com</a></p>
+            <div class="social-row" aria-label="Social and contact links">
+              <a class="social" data-whatsapp href="#contact" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.37 2 11.76c0 1.72.46 3.4 1.34 4.88L2 22l5.53-1.45A10.2 10.2 0 0 0 12.04 21.5C17.56 21.5 22 17.13 22 11.75 22 6.37 17.56 2 12.04 2zm5.95 14.3c-.25.7-1.45 1.29-2.02 1.37-.52.08-1.18.11-1.9-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.37-5.16-4.57-.15-.2-1.25-1.66-1.25-3.17 0-1.5.79-2.24 1.07-2.54.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.85 2.08.93 2.23.08.15.13.33.02.53-.1.2-.16.33-.31.5-.16.18-.33.4-.47.53-.16.15-.32.32-.14.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.57.35.08.13.08.73-.17 1.43z"/></svg>
+              </a>
+              <a class="social" data-gmail href="#contact" aria-label="Gmail">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 4.8-8-4.8V6l8 4.8L20 6v2.24z"/></svg>
+              </a>
+              <a class="social" data-facebook href="#contact" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
+              </a>
+              <a class="social" data-instagram href="#contact" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM17.4 6.6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+              </a>
+            </div>
+            <p class="sub">Preschool, school, academy, café, salon, shop, workshop, or a business close to one of these.</p>
+          </div>
+          <form class="form" id="enquiry-form">
+            <label>Your name<input name="name" required placeholder="Full name"></label>
+            <label>Business<input name="business" required placeholder="Preschool, café, salon..."></label>
+            <label>I want to see
+              <select name="interest">
+                <option>Pre-school ERP</option>
+                <option>School ERP</option>
+                <option>Academy ERP</option>
+                <option>Café / Restaurant POS</option>
+                <option>Salon POS</option>
+                <option>Invoicing software</option>
+                <option>Custom software</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" placeholder="Tell us how the business runs today."></textarea></label>
+            <div class="form-actions">
+              <button class="btn btn-whatsapp" type="submit" data-channel="whatsapp">Send on WhatsApp</button>
+              <button class="btn btn-ghost" type="submit" data-channel="gmail">Send with Gmail</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <div>© <span id="year"></span> Vyzentra Solutions</div>
+      <div class="social-row" aria-label="Social and contact links">
+        <a class="social" data-whatsapp href="#contact" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.37 2 11.76c0 1.72.46 3.4 1.34 4.88L2 22l5.53-1.45A10.2 10.2 0 0 0 12.04 21.5C17.56 21.5 22 17.13 22 11.75 22 6.37 17.56 2 12.04 2zm5.95 14.3c-.25.7-1.45 1.29-2.02 1.37-.52.08-1.18.11-1.9-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.37-5.16-4.57-.15-.2-1.25-1.66-1.25-3.17 0-1.5.79-2.24 1.07-2.54.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.85 2.08.93 2.23.08.15.13.33.02.53-.1.2-.16.33-.31.5-.16.18-.33.4-.47.53-.16.15-.32.32-.14.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.57.35.08.13.08.73-.17 1.43z"/></svg>
+        </a>
+        <a class="social" data-gmail href="#contact" aria-label="Gmail">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 4.8-8-4.8V6l8 4.8L20 6v2.24z"/></svg>
+        </a>
+        <a class="social" data-facebook href="#contact" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h2.6l.4-3H13v-2c0-.6.4-1 1-1z"/></svg>
+        </a>
+        <a class="social" data-instagram href="#contact" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4zm10 2H7a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm-5 3.2A3.8 3.8 0 1 1 8.2 12 3.8 3.8 0 0 1 12 8.2zm0 2A1.8 1.8 0 1 0 13.8 12 1.8 1.8 0 0 0 12 10.2zM17.4 6.6a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-fab" data-whatsapp href="#contact" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.5 2 2 6.37 2 11.76c0 1.72.46 3.4 1.34 4.88L2 22l5.53-1.45A10.2 10.2 0 0 0 12.04 21.5C17.56 21.5 22 17.13 22 11.75 22 6.37 17.56 2 12.04 2zm5.95 14.3c-.25.7-1.45 1.29-2.02 1.37-.52.08-1.18.11-1.9-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.37-5.16-4.57-.15-.2-1.25-1.66-1.25-3.17 0-1.5.79-2.24 1.07-2.54.28-.3.61-.38.81-.38h.58c.19 0 .44-.07.69.53.25.6.85 2.08.93 2.23.08.15.13.33.02.53-.1.2-.16.33-.31.5-.16.18-.33.4-.47.53-.16.15-.32.32-.14.62.18.3.8 1.32 1.72 2.14 1.18 1.05 2.18 1.38 2.48 1.53.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.76.83 2.06.98.3.15.5.23.57.35.08.13.08.73-.17 1.43z"/></svg>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/hero3d.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
