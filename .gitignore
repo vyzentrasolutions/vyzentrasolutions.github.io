@@ -5,5 +5,6 @@ _capture/
 Thumbs.db
 assets/img/*
 !assets/img/logo.png
+!assets/img/favicon.png
 assets/video/
 assets/instagram/

@@ -87,6 +87,7 @@ button { cursor: pointer; }
 .brand img {
   height: 46px;
   width: auto;
+  image-rendering: auto;
 }
 .nav-links {
   display: flex;
